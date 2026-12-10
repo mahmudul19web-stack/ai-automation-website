@@ -1,0 +1,6 @@
+GENUINE PHOTOGRAPHY SOURCE LIST
+Images are genuine photographs from Unsplash CDN, not AI-generated.
+The website references these original JPG photo URLs. Internet access is required to display them.
+image-01.jpg — https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=1600&q=85
+image-02.jpg — https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1600&q=85
+image-03.jpg — https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=85
